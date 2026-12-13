@@ -1,0 +1,13 @@
+{
+  "geode": "4.0.0",
+  "version": "1.0.0",
+  "id": "yourname.gdpainter",
+  "name": "GD Painter",
+  "developer": "YourName",
+  "description": "Paint icons for every gamemode at once and export a texture pack.",
+  "gd": {
+    "win": "*",
+    "android": "*"
+  },
+  "tags": ["customization"]
+}
